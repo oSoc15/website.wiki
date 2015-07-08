@@ -1,5 +1,3 @@
-EduCal bug reporting checklist
-
 # Overall
 
 1. Summarizing title
